@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>E‑Exclusive Hotel</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- AOS CSS -->
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+  <header class="main-header">
+    <div class="logo">
+      <img src="images/logo.jpg" alt="E‑Exclusive Hotel Logo" class="logo-img">
+      <span class="logo-text">E‑Exclusive Hotel</span>
+    </div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#rooms">Rooms</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hotel Intro Section -->
+  <section class="hotel-intro">
+    <div class="intro-content">
+      <h2>Welcome to <span class="highlight">E‑Exclusive Hotel</span></h2>
+      <p>
+        <span class="highlight">🏨 A standout gem</span> nestled at <strong>1 E Exclusive Close (Ore‑Ofe Bus Stop), Sango Eleyele Road, near WAEC Junction, Ijokodo, Ibadan</strong>.<br>
+        <span class="highlight">⭐ Boasting an exceptional <strong>8.8 rating</strong> on Hotels.ng</span>, our property is celebrated for its balance of <span class="highlight">elegance</span>, <span class="highlight">comfort</span>, and <span class="highlight">attentive service</span>.
+      </p>
+      <h3>Our Room Types</h3>
+      <ul class="room-types">
+        <li>Classic</li>
+        <li>Executive</li>
+        <li>Gold</li>
+        <li>Deluxe</li>
+        <li>Executive Suite</li>
+        <li>Royal Suite</li>
+        <li>Presidential Suite</li>
+      </ul>
+      <p>
+        <em>Each provides a unique blend of space, style, and comfort to suit a variety of traveler needs.</em>
+      </p>
+      <h3>Amenities</h3>
+      <ul class="amenities">
+        <li>🍽️ Restaurant & Bar serving local and international dishes</li>
+        <li>🏊‍♂️ Swimming Pool & Fitness Room</li>
+        <li>📶 Complimentary Wi-Fi, valet parking, luggage storage, 24-hour front desk</li>
+        <li>🧺 Laundry, dry cleaning, and concierge services</li>
+      </ul>
+      <h3>Prime Location</h3>
+      <p>
+        <span class="highlight">📍</span> For leisure and business travelers, our prime address places you within a short drive of top Ibadan attractions like Agodi Gardens, the University of Ibadan Zoo, Ventura Mall, Adventure Parks, and Adamasingba Stadium.<br>
+        Nearby landmarks include St. David’s Anglican Church and various shopping options, all within reach for convenient exploration.
+      </p>
+    </div>
+  </section>
+
+  <!-- Hero Section -->
+  <section class="hero" data-aos="fade-in">
+    <div class="hero-content">
+      <h1>Welcome to E‑Exclusive Hotel</h1>
+      <p>Experience comfort, luxury, and hospitality in the heart of Ibadan.</p>
+      <a href="#rooms" class="hero-btn">View Rooms</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      Welcome to E‑Exclusive Hotel, located at 1 Sango Eleyele Road, near WAEC Junction, Ibadan.
+      We offer well-furnished rooms with free Wi-Fi, air-conditioning,
+      24/7 security, an on-site restaurant, and bar. Whether it's business or leisure,
+      enjoy modern comfort close to Agodi Gardens, UI Zoological Garden, Cocoa House, and Dugbe Market.
+    </p>
+  </section>
+
+  <section id="rooms">
+    <h2>Rooms & Suites</h2>
+    <div class="slideshow-container">
+      <div class="slide fade" onclick="openRoomModal(1)">
+        <img src="images/hotel_classic_356718_5.jpg" alt="Classic Room">
+        <div class="caption">Classic Room</div>
+      </div>
+      <div class="slide fade" onclick="openRoomModal(2)">
+        <img src="images/hotel_gold_460673_3.jpg" alt="Gold Room">
+        <div class="caption">Gold Room</div>
+      </div>
+      <div class="slide fade" onclick="openRoomModal(3)">
+        <img src="images/hotel_deluxe_506975_2.jpg" alt="Deluxe Room">
+        <div class="caption">Deluxe Room</div>
+      </div>
+      <div class="slide fade" onclick="openRoomModal(4)">
+        <img src="images/hotel_executive_152981_4.jpg" alt="Executive Room">
+        <div class="caption">Executive Room</div>
+      </div>
+      <div class="slide fade" onclick="openRoomModal(5)">
+        <img src="images/hotel_royal_suite_720073_1.jpg" alt="Royal Suite">
+        <div class="caption">Royal Suite</div>
+      </div>
+      <!-- Add more slides if you want, e.g. room.jpg, room pic.jpg, rooms!.jpg -->
+      <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides(1)">&#10095;</a>
+    </div>
+    <div class="dots" style="text-align:center; margin-top:12px;">
+      <span class="dot" onclick="currentSlide(1)"></span>
+      <span class="dot" onclick="currentSlide(2)"></span>
+      <span class="dot" onclick="currentSlide(3)"></span>
+      <span class="dot" onclick="currentSlide(4)"></span>
+      <span class="dot" onclick="currentSlide(5)"></span>
+    </div>
+
+    <!-- Room Modals -->
+    <div id="roomModal1" class="room-modal">
+      <div class="room-modal-content">
+        <span class="close" onclick="closeRoomModal(1)">&times;</span>
+        <img src="images/hotel_classic_356718_5.jpg" alt="Classic Room">
+        <h3>Classic Room</h3>
+        <p><strong>Price:</strong> ₦30,000 / Night</p>
+        <a href="contact.html" class="book-btn">Book Now</a>
+      </div>
+    </div>
+    <div id="roomModal2" class="room-modal">
+      <div class="room-modal-content">
+        <span class="close" onclick="closeRoomModal(2)">&times;</span>
+        <img src="images/hotel_gold_460673_3.jpg" alt="Gold Room">
+        <h3>Gold Room</h3>
+        <p><strong>Price:</strong> ₦40,500 / Night</p>
+        <a href="contact.html" class="book-btn">Book Now</a>
+      </div>
+    </div>
+    <div id="roomModal3" class="room-modal">
+      <div class="room-modal-content">
+        <span class="close" onclick="closeRoomModal(3)">&times;</span>
+        <img src="images/hotel_deluxe_506975_2.jpg" alt="Deluxe Room">
+        <h3>Deluxe Room</h3>
+        <p><strong>Price:</strong> ₦46,000 / Night</p>
+        <a href="contact.html" class="book-btn">Book Now</a>
+      </div>
+    </div>*
+    <div id="roomModal4" class="room-modal">
+      <div class="room-modal-content">
+        <span class="close" onclick="closeRoomModal(4)">&times;</span>
+        <img src="images/hotel_executive_152981_4.jpg" alt="Executive Room">
+        <h3>Executive Room</h3>
+        <p><strong>Price:</strong> ₦35,000 / Night</p>
+        <a href="contact.html" class="book-btn">Book Now</a>
+      </div>
+    </div>
+    <div id="roomModal5" class="room-modal">
+      <div class="room-modal-content">
+        <span class="close" onclick="closeRoomModal(5)">&times;</span>
+        <img src="images/hotel_royal_suite_720073_1.jpg" alt="Royal Suite">
+        <h3>Royal Suite</h3>
+        <p><strong>Price:</strong> ₦52,000 / Night</p>
+        <a href="contact.html" class="book-btn">Book Now</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact & Location</h2>
+    <p>📍 1 Sango Eleyele Road, near WAEC Junction, Ijokodo, Ibadan, Nigeria</p>
+    <p>📞 +234 07051420707</p>
+    <p>✉️ reservation@eexclusivehotel.ng</p>
+  </section>
+
+  <section class="testimonials">
+    <h2>What Our Guests Say</h2>
+    <div class="testimonial">
+      <p>"Amazing hospitality and beautiful rooms!"</p>
+      <span>- Jane D.</span>
+    </div>
+    <div class="testimonial">
+      <p>"The best hotel experience in Ibadan."</p>
+      <span>- Michael O.</span>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2 data-aos="fade-up">Gallery</h2>
+    <div class="slideshow-container gallery-slideshow">
+      <div class="slide fade">
+        <img src="images/ENTRANCE.jpeg" alt="" loading="lazy">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5833.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5836.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5837.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5838.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5841.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5844.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5845.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5848.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5852.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5854.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5856.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5859.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5860.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5861.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5864.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5867.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5868.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5869.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5876.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5877.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5879.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5880.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5882.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5884.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5887.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5888.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5889.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5892.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5893.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5894.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5895.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5896.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5898.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5899.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5900.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5901.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5903.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5904.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5905.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5908.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5911.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5912.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5913.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5915.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5917.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5918.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5919.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5920.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5921.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5922.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5923.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5924.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5925.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5926.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5927.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5928.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5929.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5931.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5933.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5934.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5935.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5936.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5937.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5939.jpeg" alt="">
+      </div>
+      <div class="slide fade">
+        <img src="images/IMG_5940.jpeg" alt="">
+      </div>
+      <a class="prev" id="galleryPrev" onclick="plusGallerySlides(-1)" style="display:none;">&#10094;</a>
+      <a class="next" id="galleryNext" onclick="plusGallerySlides(1)">&nbsp;&#10095;</a>
+    </div>
+    <div class="dots gallery-dots" style="text-align:center; margin-top:12px;">
+      <!-- Example: If you have 60 images, add 60 dots below -->
+      <span class="dot" onclick="currentGallerySlide(1)"></span>
+      <span class="dot" onclick="currentGallerySlide(2)"></span>
+      <span class="dot" onclick="currentGallerySlide(3)"></span>
+      <span class="dot" onclick="currentGallerySlide(4)"></span>
+      <span class="dot" onclick="currentGallerySlide(5)"></span>
+      <span class="dot" onclick="currentGallerySlide(6)"></span>
+      <span class="dot" onclick="currentGallerySlide(7)"></span>
+      <span class="dot" onclick="currentGallerySlide(8)"></span>
+      <span class="dot" onclick="currentGallerySlide(9)"></span>
+      <span class="dot" onclick="currentGallerySlide(10)"></span>
+      <span class="dot" onclick="currentGallerySlide(11)"></span>
+      <span class="dot" onclick="currentGallerySlide(12)"></span>
+      <span class="dot" onclick="currentGallerySlide(13)"></span>
+      <span class="dot" onclick="currentGallerySlide(14)"></span>
+      <span class="dot" onclick="currentGallerySlide(15)"></span>
+      <span class="dot" onclick="currentGallerySlide(16)"></span>
+      <span class="dot" onclick="currentGallerySlide(17)"></span>
+      <span class="dot" onclick="currentGallerySlide(18)"></span>
+      <span class="dot" onclick="currentGallerySlide(19)"></span>
+      <span class="dot" onclick="currentGallerySlide(20)"></span>
+      <span class="dot" onclick="currentGallerySlide(21)"></span>
+      <span class="dot" onclick="currentGallerySlide(22)"></span>
+      <span class="dot" onclick="currentGallerySlide(23)"></span>
+      <span class="dot" onclick="currentGallerySlide(24)"></span>
+      <span class="dot" onclick="currentGallerySlide(25)"></span>
+      <span class="dot" onclick="currentGallerySlide(26)"></span>
+      <span class="dot" onclick="currentGallerySlide(27)"></span>
+      <span class="dot" onclick="currentGallerySlide(28)"></span>
+      <span class="dot" onclick="currentGallerySlide(29)"></span>
+      <span class="dot" onclick="currentGallerySlide(30)"></span>
+      <span class="dot" onclick="currentGallerySlide(31)"></span>
+      <span class="dot" onclick="currentGallerySlide(32)"></span>
+      <span class="dot" onclick="currentGallerySlide(33)"></span>
+      <span class="dot" onclick="currentGallerySlide(34)"></span>
+      <span class="dot" onclick="currentGallerySlide(35)"></span>
+      <span class="dot" onclick="currentGallerySlide(36)"></span>
+      <span class="dot" onclick="currentGallerySlide(37)"></span>
+      <span class="dot" onclick="currentGallerySlide(38)"></span>
+      <span class="dot" onclick="currentGallerySlide(39)"></span>
+      <span class="dot" onclick="currentGallerySlide(40)"></span>
+      <span class="dot" onclick="currentGallerySlide(41)"></span>
+      <span class="dot" onclick="currentGallerySlide(42)"></span>
+      <span class="dot" onclick="currentGallerySlide(43)"></span>
+      <span class="dot" onclick="currentGallerySlide(44)"></span>
+      <span class="dot" onclick="currentGallerySlide(45)"></span>
+      <span class="dot" onclick="currentGallerySlide(46)"></span>
+      <span class="dot" onclick="currentGallerySlide(47)"></span>
+      <span class="dot" onclick="currentGallerySlide(48)"></span>
+      <span class="dot" onclick="currentGallerySlide(49)"></span>
+      <span class="dot" onclick="currentGallerySlide(50)"></span>
+      <span class="dot" onclick="currentGallerySlide(51)"></span>
+      <span class="dot" onclick="currentGallerySlide(52)"></span>
+      <span class="dot" onclick="currentGallerySlide(53)"></span>
+      <span class="dot" onclick="currentGallerySlide(54)"></span>
+      <span class="dot" onclick="currentGallerySlide(55)"></span>
+      <span class="dot" onclick="currentGallerySlide(56)"></span>
+      <span class="dot" onclick="currentGallerySlide(57)"></span>
+      <span class="dot" onclick="currentGallerySlide(58)"></span>
+      <span class="dot" onclick="currentGallerySlide(59)"></span>
+      <span class="dot" onclick="currentGallerySlide(60)"></span>
+      <!-- Add/remove dots to match number of images/slides -->
+    </div>
+  </section>
+
+  <section class="map-section">
+    <h2>Find Us</h2>
+    <iframe src="https://www.google.com/maps?q=1+Sango+Eleyele+Road,+Ibadan&output=embed" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 E‑Exclusive Hotel. All rights reserved.</p>
+  </footer>
+
+  <div class="social-links">
+  <a href="https://wa.me/2349153887800" target="_blank" aria-label="Chat on WhatsApp">
+    <img src="images/whatsapp.png" alt="WhatsApp" class="whatsapp-icon">
+  </a>
+</div>
+
+  <!-- Sticky Book Now Button -->
+  <a href="contact.html" class="sticky-book-btn" aria-label="Book Now on WhatsApp">
+    Book Now
+  </a>
+
+  <script>
+  const navToggle = document.querySelector('.nav-toggle');
+  const navList = document.querySelector('.main-nav ul');
+  navToggle.addEventListener('click', () => {
+    navList.classList.toggle('open');
+  });
+  </script>
+  <script>
+let slideIndex = 1;
+showSlides(slideIndex);
+
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+function showSlides(n) {
+  let i;
+  let slides = document.getElementsByClassName("slide");
+  let dots = document.getElementsByClassName("dot");
+  if (n > slides.length) {slideIndex = 1}
+  if (n < 1) {slideIndex = slides.length}
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";
+  }
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";
+  dots[slideIndex-1].className += " active";
+}
+// Optional: Auto-slide
+setInterval(() => { plusSlides(1); }, 5000);
+</script>
+<script>
+let gallerySlideIndex = 1;
+showGallerySlides(gallerySlideIndex);
+
+function plusGallerySlides(n) {
+  showGallerySlides(gallerySlideIndex += n);
+}
+function currentGallerySlide(n) {
+  showGallerySlides(gallerySlideIndex = n);
+}
+function showGallerySlides(n) {
+  let i;
+  let slides = document.querySelectorAll("#gallery .slide");
+  let dots = document.querySelectorAll(".gallery-dots .dot");
+  if (n > slides.length) {gallerySlideIndex = 1}
+  if (n < 1) {gallerySlideIndex = slides.length}
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";
+  }
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  if(slides.length > 0) {
+    slides[gallerySlideIndex-1].style.display = "block";
+    if(dots.length > 0) dots[gallerySlideIndex-1].className += " active";
+  }
+}
+// Optional: Auto-slide for gallery
+setInterval(() => { plusGallerySlides(1); }, 6000);
+</script>
+<script>
+function openRoomModal(n) {
+  document.getElementById('roomModal' + n).style.display = 'flex';
+}
+function closeRoomModal(n) {
+  document.getElementById('roomModal' + n).style.display = 'none';
+}
+// Optional: Close modal when clicking outside content
+window.onclick = function(event) {
+  for (let i = 1; i <= 5; i++) {
+    let modal = document.getElementById('roomModal' + i);
+    if (modal && event.target === modal) {
+      modal.style.display = "none";
+    }
+  }
+}
+</script>
+<!-- AOS JS -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 900, // animation duration in ms
+    once: true     // animation only once
+  });
+</script>
+</body>
+</html>
+
